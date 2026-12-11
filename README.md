@@ -1,18 +1,11 @@
-# My First JavaScript Program
-
-This is my first JavaScript assignment at 10x Professional College.
-
-## About the Program
-
-This program prints a greeting, my name, and my goal for the end of the year.
-
-## Program Output
+# hw01-hello
 
 hello!
 my name is Tamta.
-my aim is to create a website by the end of the year.
+by the end of the year I want to build my own websites.
+```
 
-## Software Versions
+## Versions
 
-Node.js: v26.14.0
-Git: git version 2.56.1.windows.2
+- Node.js: `v26.14.0`
+- Git: `git version 2.56.1.windows.2`
